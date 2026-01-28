@@ -1,0 +1,3 @@
+doc1.txt --> Cluster 2
+doc2.txt --> Cluster 0
+doc3.txt --> Cluster 1
